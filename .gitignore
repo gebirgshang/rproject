@@ -1,0 +1,15 @@
+# v1 = original drawing, not part of the published v2 project
+/Ansamblu_Stoian_Alin.dwg
+/model/
+/renders/
+/src/original_R2000.dxf
+
+# local tooling / generated scratch
+/.claude/
+ErrorReports/
+__pycache__/
+*.bak
+*.dwl
+*.dwl2
+*.blend1
+v2/v2_robert.dxf
